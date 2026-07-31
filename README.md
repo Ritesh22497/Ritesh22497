@@ -1,73 +1,87 @@
-<h1 align="center">Hi 👋, I'm Ritesh</h1>
-<h3 align="center">Senior Flutter Developer | Mobile App Architect | Clean Code Enthusiast</h3>
+<!-- <h1 align="center">Hi, I'm Ritesh Sharma 👋</h1>
+<h3 align="center">Flutter Developer | Cross-Platform App Engineer | 10+ Apps Shipped to Production</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=02A6F2&center=true&vCenter=true&width=500&lines=Flutter+%26+Dart+Developer;Cross-Platform+App+Expert;Clean+Architecture+%7C+BLoC+%7C+GetX;Turning+Ideas+into+Pixel-Perfect+Apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=02A6F2&center=true&vCenter=true&width=600&lines=Flutter+%26+Dart+Developer;2%2B+Years+Building+Production+Apps;100%2C000%2B+Combined+App+Downloads;Firebase+%7C+Provider+%7C+RESTful+APIs" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="mailto:riteshthakur22497@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/ritesh-sharma-flutter"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="tel:+916387971226"><img src="https://img.shields.io/badge/Call-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 </p>
 
 ---
 
-### 🚀 About Me
+### 👨‍💻 About Me
 
-- 💻 Senior Flutter Developer with hands-on experience building scalable, production-grade mobile apps
-- 🏗️ I love writing clean, maintainable code using **Clean Architecture**, **MVVM**, and **SOLID principles**
-- 📱 Experienced in both **Android** & **iOS** app development using Flutter
-- 🔭 Currently building high-performance, pixel-perfect cross-platform applications
-- 🌱 Always exploring new tools in the Flutter/Dart ecosystem
-- ⚡ Fun fact: I debug faster with a cup of chai ☕
+I'm a dedicated **Flutter Developer** with over **2 years of experience** crafting high-performance, cross-platform mobile applications. I've shipped **10+ apps to production** with a combined **100,000+ downloads**, working across the full stack of Flutter development — from Firebase & Provider state management to RESTful APIs and payment gateway integrations.
+
+- 🏢 Currently building at **Weblord Infotech** — cross-platform apps, Razorpay & Firebase integration
+- 📱 Shipped apps across spiritual services, real estate, HR-tech, job portals & e-commerce
+- ⚡ Focused on performance — improved app efficiency by **30%** in past projects
+- 🧑‍🏫 Enjoy mentoring junior developers and working in agile teams
+- 📍 Based in Lucknow, Uttar Pradesh, India
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Skills
 
-**Languages & Frameworks**
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" />
-</p>
-
-**State Management**
-<p>
-  <img src="https://img.shields.io/badge/BLoC-3D5AFE?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Provider-13B9FD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Riverpod-0F9D58?style=for-the-badge" />
-</p>
-
-**Backend & Database**
-<p>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/REST%20API-005571?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hive-FFB300?style=for-the-badge" />
-</p>
-
-**Tools & Platforms**
-<p>
+  <img src="https://img.shields.io/badge/Provider-13B9FD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REST%20API-005571?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agile-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
 </p>
 
 ---
 
-### 📌 Featured Projects
+### 💼 Experience
 
-<!-- Apna project list yaha daalo — har project ka ek row bana diya hai, bas naam/link/description fill karo -->
+**Flutter Developer** · Weblord Infotech · *Jan 2024 – Present*
+- Developing cross-platform mobile apps using Flutter and Provider state management
+- Integrated Razorpay payment gateway, Firebase, and RESTful APIs
+- Mentoring junior developers on Flutter best practices
 
-| 🚀 Project | 📝 Description | 🛠️ Tech Used | 🔗 Link |
-|---|---|---|---|
-| **Project Name 1** | Short description of what the app does | Flutter, BLoC, Firebase | [Repo](https://github.com/Ritesh22497/) |
-| **Project Name 2** | Short description of what the app does | Flutter, GetX, REST API | [Repo](https://github.com/Ritesh22497/) |
-| **Project Name 3** | Short description of what the app does | Flutter, Provider, SQLite | [Repo](https://github.com/Ritesh22497/) |
+**Flutter Developer** · Hindtech IT Solution · *Mar 2023 – Jan 2024* · Lucknow, India
+- Built 5+ production apps using SQLite for local data persistence
+- Optimized app performance by **30%**
+- Implemented offline functionality; worked in agile sprints
 
-> 💡 Tip: Har project ka README achha likha ho, screenshots/GIF add karo — recruiters ko turant impress karta hai.
+**Junior Flutter Developer** · Papaya Coders Pvt. Ltd. · *Jan 2022 – Mar 2023* · Lucknow, India
+- Assisted in app development and learned the Flutter framework from the ground up
+
+---
+
+### 🚀 Featured Projects
+
+| App | Description | Highlights |
+|---|---|---|
+| 🕉️ **[Pujari Ji](https://play.google.com/store/apps/details?id=com.app.pujari_ji)** | Spiritual services app for Pooja bookings & astrology consultations | Razorpay payments, Firebase backend |
+| 🙏 **[As Pujari Ji](https://play.google.com/store/apps/details?id=com.app.aspujariji)** | Vendor-side companion app for Pujari Ji | Booking management for service providers |
+| 🎨 **[Day 2 Day Post](https://play.google.com/store/apps/details?id=com.app.day2daypost)** | Design/poster-making tool | 500+ templates, custom painter-based rendering engine |
+| 🧑‍💼 **[HRMS App](https://play.google.com/store/apps/details?id=com.payroll_project.rashmi_hrms)** | Complete HR management system | Biometric attendance, payroll, JWT authentication |
+| 🏠 **[Housing Magic CP](https://play.google.com/store/apps/details?id=com.housingmagic.cp&pcampaignid=web_share)** | Real estate platform | Property search, Google Maps integration |
+| 💼 **[Global Job MG](https://play.google.com/store/apps/details?id=com.mgheewala_job_portal&pcampaignid=web_share)** | Job portal app | Resume builder, application tracking |
+| 🛒 **E-Shop** | Full-featured e-commerce app | Cart, wallet, promo codes, multi-language support |
+
+**Additional builds:** Real-time Live Chat (Firebase), SQLite CRUD module, 24×7 IT Support tool
+
+---
+
+### 🎓 Education
+
+- **B.Tech** — Sagar Institute of Technology & Management *(2021 – 2024)*
+- **Diploma in Computer Science Engineering** — Government Polytechnic, Adampur, Gonda *(2017 – 2020)*
 
 ---
 
@@ -88,14 +102,8 @@
 
 ---
 
-### 🤝 Connect with Me
-
-<p align="left">
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-</p>
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Ritesh22497&label=Profile%20Views&color=0e75b6&style=flat" alt="Ritesh22497" />
 </p>
+
+<p align="center"><i>📩 Open to Flutter development opportunities — reach out at riteshthakur22497@gmail.com</i></p>
