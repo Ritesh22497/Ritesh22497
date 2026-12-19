@@ -1,384 +1,268 @@
-# Hi, I'm Ritesh Sharma 👋
+<!-- ========== PROFILE HEADER ========== -->
 
-### Flutter Developer | Cross-Platform App Engineer | Open-Source Package Creator | 10+ Production Apps
+<h1 align="center">Hi 👋, I'm Ritesh Sharma</h1>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=02A6F2&center=true&vCenter=true&width=700&lines=Flutter+%26+Dart+Developer;4%2B+Years+of+Development+Experience;10%2B+Production+Apps+Shipped;100%2C000%2B+Combined+App+Downloads;Open+Source+Flutter+Package+Developer;Building+The+Eminent+News+(TEN)](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=21\&pause=1000\&color=02A6F2\&center=true\&vCenter=true\&width=700\&lines=Flutter+%26+Dart+Developer;4%2B+Years+of+Development+Experience;10%2B+Production+Apps+Shipped;100%2C000%2B+Combined+App+Downloads;Open+Source+Flutter+Package+Developer;Building+The+Eminent+News+\(TEN\))" alt="Typing SVG" />
-\</p>
+<h3 align="center">🚀 Flutter Developer | Mobile Application Developer</h3>
 
-\<p align="center">
-&#x20; \<a href="mailto\:riteshthakur22497\@gmail.com">\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a>
-&#x20; \<a href="[https://www.linkedin.com/in/ritesh-sharma-flutter](https://www.linkedin.com/in/ritesh-sharma-flutter)">\<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>
-&#x20; \<a href="[https://github.com/Ritesh22497](https://github.com/Ritesh22497)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
-&#x20; \<a href="tel:+916387971226">\<img src="[https://img.shields.io/badge/Call-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/Call-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)"/>\</a>
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Flutter+Developer+%7C+4%2B+Years+Experience;Building+Beautiful+Mobile+Applications;Firebase+%7C+REST+API+%7C+State+Management;Turning+Ideas+Into+Real+Products" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ritesh22497">
+    <img src="https://komarev.com/ghpvc/?username=Ritesh22497&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  </a>
+  <a href="https://github.com/Ritesh22497?tab=followers">
+    <img src="https://img.shields.io/github/followers/Ritesh22497?label=Followers&style=social" alt="GitHub Followers" />
+  </a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a passionate **Flutter Developer with 4+ years of experience** building scalable, high-performance and user-friendly cross-platform mobile applications.
+I'm a passionate **Flutter Developer with 4+ years of professional experience**, specializing in building beautiful, scalable, and high-performance mobile applications.
 
-I have successfully worked on **10+ production applications**, covering domains such as News & Media, Real Estate, HRMS, E-commerce, Spiritual Services, Job Portals and Community Platforms.
-
-Alongside application development, I also create and publish reusable Flutter packages on pub.dev to solve real-world development problems.
-
-Currently, I'm working on **The Eminent News (TEN)**, a multilingual news and educational platform focused on current affairs, competitive exam preparation and community engagement.
-
-- 🏢 Working at **Weblord Infotech**
-- 📱 10+ production applications delivered.
-- 🌍 100,000+ combined app downloads.
+- 📱 Developed and delivered **10+ production applications**.
+- 🌍 Worked on applications with **100,000+ combined downloads**.
 - 📦 Published Flutter packages on pub.dev.
-- 🚀 Building and maintaining The Eminent News (TEN).
-- 💳 Payment Gateway Integration using Razorpay.
-- 🔥 Firebase services, Analytics, Crashlytics and Push Notifications.
-- ⚡ Focused on performance, clean code and scalable architecture.
-- 📍 Lucknow, Uttar Pradesh, India.
+- 🔥 Experienced in Firebase and REST API integration.
+- ⚡ Skilled in Provider, GetX, and Riverpod.
+- 🎯 Focused on performance, reusable components, and great user experience.
+- 💡 Always learning and exploring new technologies.
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🚀 My Expertise
 
-### Mobile App Development
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)"/>
-\</p>
+### 📱 Mobile Development
+- Flutter Application Development
+- Dart Programming
+- Responsive UI Development
+- Custom Widgets
+- App Deployment
+- Performance Optimization
 
-### State Management & Architecture
+</td>
+<td width="50%" valign="top">
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Provider-13B9FD?style=for-the-badge](https://img.shields.io/badge/Provider-13B9FD?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/BLoC-00599C?style=for-the-badge](https://img.shields.io/badge/BLoC-00599C?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Clean%20Architecture-333333?style=for-the-badge](https://img.shields.io/badge/Clean%20Architecture-333333?style=for-the-badge)"/>
-\</p>
+### 🔥 Application Integration
+- REST API Integration
+- Firebase Integration
+- Push Notifications
+- Razorpay Payment Gateway
+- DigiLocker Verification
+- Google Maps Integration
 
-### Backend & Database
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/REST%20API-005571?style=for-the-badge](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge\&logo=sqlite\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)"/>
-\</p>
+### 🔄 State Management
+- Provider
+- GetX
+- Riverpod
 
-### Firebase & Cloud Services
+</td>
+<td width="50%" valign="top">
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white](https://img.shields.io/badge/Analytics-E37400?style=for-the-badge\&logo=googleanalytics\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Crashlytics-FFCA28?style=for-the-badge&logo=firebase&logoColor=black](https://img.shields.io/badge/Crashlytics-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/FCM-FF6F00?style=for-the-badge&logo=firebase&logoColor=white](https://img.shields.io/badge/FCM-FF6F00?style=for-the-badge\&logo=firebase\&logoColor=white)"/>
-\</p>
+### 🧰 Development Tools
+- Git & GitHub
+- Postman
+- VS Code
+- Android Studio
+- Firebase Console
 
-### Third-Party Integrations
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge](https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge\&logo=googlemaps\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/DigiLocker-0055A4?style=for-the-badge](https://img.shields.io/badge/DigiLocker-0055A4?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Push%20Notifications-FF6F00?style=for-the-badge](https://img.shields.io/badge/Push%20Notifications-FF6F00?style=for-the-badge)"/>
-\</p>
-
-### Tools & Others
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>
-\</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🚀 Featured Projects
+## 🌟 Featured Project
 
-### 📰 1. The Eminent News (TEN)
+<h3>📰 The Eminent News (TEN)</h3>
 
-**A Multilingual News, Current Affairs & Competitive Exam Preparation Platform**
+<p>
+  <a href="https://play.google.com/store/apps/details?id=com.theeminentnews.app">
+    <img src="https://img.shields.io/badge/Google_Play-Download_App-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Download The Eminent News" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://play.google.com/store/apps/details?id=com.theeminentnews.app](https://play.google.com/store/apps/details?id=com.theeminentnews.app)">
-&#x20;   \<img src="[https://img.shields.io/badge/Download%20on-Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white](https://img.shields.io/badge/Download%20on-Google%20Play-414141?style=for-the-badge\&logo=googleplay\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.eminentnews.com/](https://www.eminentnews.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Visit-Official%20Website-02A6F2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Visit-Official%20Website-02A6F2?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+**The Eminent News** is a multilingual news and current affairs platform providing news updates, short videos, community engagement, and learning experiences.
 
-**The Eminent News (TEN)** is a multilingual news and educational application developed to make current affairs, important news and competitive exam preparation more accessible and interactive.
+### ✨ Key Features
 
-The platform combines traditional news reading with short-form videos, community engagement, quizzes, polls and personalized learning experiences.
-
-#### ✨ Key Features & Implementation
-
-**1. Multilingual News & Translation**
-
-- Multiple language support for news and educational content.
-- Dynamic language switching.
-- Translation of API-based news content.
-- HTML content translation.
-- Language-aware typography and text formatting.
-- Persistent language preferences.
-
-**2. News & Current Affairs**
-
-- Daily national and international news.
-- Government schemes and policy updates.
-- Defence, economy, science, technology and environment.
-- Category and subcategory-based news browsing.
-- Detailed news articles and editorial content.
-- Exam-oriented Prelims and Mains analysis.
-- Original government source references where available.
-
-**3. Pulse News – Quick News Reading**
-
-- Inshorts-style concise news presentation.
-- Quick summaries of important developments.
-- Easy-to-read news cards.
-- Helps users consume important updates in less time.
-
-**4. Short Videos**
-
-- Vertical short-video feed.
-- Swipe-based video browsing.
-- Video thumbnails and playback.
-- Short-form educational and current affairs content.
-- Interactive engagement and sharing.
-
-**5. Trivia & Exam Preparation**
-
-- Interactive current affairs questions.
-- Multiple-choice questions (MCQs).
-- Daily quizzes and knowledge testing.
-- Exam-oriented learning and revision.
-- Question-based engagement.
-
-**6. Community & Social Engagement**
-
-- Community posts.
-- User comments and discussions.
-- Like and reaction functionality.
-- Post engagement.
-- Poll creation and participation.
-- Interactive community experience.
-
-**7. Polls**
-
-- Interactive opinion polls.
-- Multiple-choice voting.
-- User participation.
-- Poll-based engagement and results.
-
-**8. DigiLocker Verification**
-
-- DigiLocker-based document verification integration.
-- User identity/document verification flow.
-- Verification-oriented onboarding experience.
-
-**9. Razorpay Payment Gateway**
-
-- Razorpay payment gateway integration.
-- Payment initiation and checkout flow.
-- Payment response handling.
-- Transaction-oriented user experience.
-
-**10. Firebase Integration**
-
-- Firebase Analytics for application usage and event tracking.
-- Firebase Crashlytics for crash reporting and debugging.
-- Firebase Cloud Messaging (FCM) for push notifications.
-- Notification handling and user engagement.
-
-**11. Personalization & User Experience**
-
-- Dark and Light themes.
-- Bookmark and Favorite news.
-- Customizable news listing size.
-- Personalized content preferences.
-- Push notifications for important updates.
-- Smooth navigation and responsive UI.
-
-**12. Additional Features**
-
-- News sharing.
-- Multiple news categories.
-- Short video sharing.
-- Community interaction.
-- User-friendly reading experience.
-- Exam-focused educational content.
-
-**Technologies:** Flutter, Dart, Provider, Node.js, Express.js, REST APIs, Firebase Analytics, Firebase Crashlytics, Firebase Cloud Messaging, Razorpay, DigiLocker Integration.
+| Feature | Description |
+|---|---|
+| 🌐 Multilingual | Multiple language support |
+| 🪪 DigiLocker | Verification integration |
+| 🎨 Themes | Dark and Light mode |
+| 📰 Pulse News | Quick news reading experience |
+| 🎬 Shorts | Short video experience |
+| 💬 Community | Comments and community posts |
+| ❤️ Reactions | Likes and reactions |
+| 📊 Polls | Interactive voting |
+| 🧠 Trivia | Quiz and knowledge features |
+| 💳 Payments | Razorpay integration |
+| 🔔 Notifications | Firebase Cloud Messaging |
+| 📈 Analytics | Firebase Analytics |
+| 🛠️ Crash Reports | Firebase Crashlytics |
+| 🔖 Bookmarks | Save favorite news |
 
 ---
 
-### 📦 2. My Open Source Flutter Packages
+## 📦 Published Flutter Packages
 
-I enjoy solving real-world Flutter development problems and converting reusable solutions into packages that other developers can integrate into their applications.
+<p align="center">
+  <a href="https://pub.dev/packages/bhasha_kit">
+    <img src="https://img.shields.io/pub/v/bhasha_kit?label=Bhasha%20Kit&logo=dart&color=0175C2&style=for-the-badge" alt="Bhasha Kit" />
+  </a>
+  &nbsp;
+  <a href="https://pub.dev/packages/flutter_smart_image_picker">
+    <img src="https://img.shields.io/pub/v/flutter_smart_image_picker?label=Smart%20Image%20Picker&logo=dart&color=0175C2&style=for-the-badge" alt="Flutter Smart Image Picker" />
+  </a>
+</p>
 
-#### 🌐 Bhasha Kit
+### 1. Bhasha Kit
+A published Flutter package for language-related functionality.
 
-**A Flutter Localization, Dynamic Translation & Indian Language Toolkit**
+🔗 [Explore Bhasha Kit on pub.dev](https://pub.dev/packages/bhasha_kit)
 
-\<p>
-&#x20; \<a href="[https://pub.dev/packages/bhasha_kit](https://pub.dev/packages/bhasha_kit)">
-&#x20;   \<img src="[https://img.shields.io/badge/pub.dev-bhasha__kit-0175C2?style=for-the-badge&logo=dart&logoColor=white](https://img.shields.io/badge/pub.dev-bhasha__kit-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+### 2. Flutter Smart Image Picker
+A published Flutter package for smart image-picking functionality.
 
-Bhasha Kit is a Provider-based Flutter package designed to simplify multilingual application development, dynamic translation and Indian language typography.
-
-**Key Features:**
-
-- Supports 12 Indian languages.
-- Static localization with translation dictionaries.
-- Dynamic text and API response translation.
-- HTML content translation.
-- JSON Map, List and Model translation.
-- Multiple-language translation in a single operation.
-- Runtime language switching.
-- Persistent translation caching.
-- Protected terms and placeholders.
-- Indic language punctuation and typography handling.
-- Urdu and RTL-aware text formatting.
-- Customizable language picker and settings UI.
-- Translation ON/OFF controls.
-- Provider-based state management.
-- Fallback translation adapters.
-
-**Technologies:** Flutter, Dart, Provider, REST APIs, SharedPreferences, HTML Translation.
-
-**Package:** [https://pub.dev/packages/bhasha_kit](https://pub.dev/packages/bhasha_kit)
+🔗 [Explore Flutter Smart Image Picker on pub.dev](https://pub.dev/packages/flutter_smart_image_picker)
 
 ---
 
-#### 🖼️ Flutter Smart Image Picker
+## 🛠️ Tech Stack
 
-**A Customizable Image Picking, Cropping & Compression Package**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,vscode,git,github,postman,html,css&perline=5" alt="Technology Stack" />
+</p>
 
-\<p>
-&#x20; \<a href="[https://pub.dev/packages/flutter_smart_image_picker](https://pub.dev/packages/flutter_smart_image_picker)">
-&#x20;   \<img src="[https://img.shields.io/badge/pub.dev-flutter__smart__image__picker-0175C2?style=for-the-badge&logo=dart&logoColor=white](https://img.shields.io/badge/pub.dev-flutter__smart__image__picker-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
-
-Flutter Smart Image Picker is a reusable Flutter package extracted from real-world application development to simplify image selection, processing and uploading.
-
-**Key Features:**
-
-- Camera and Gallery image selection.
-- Customizable camera/gallery bottom sheet.
-- Circle, square and rectangle cropping.
-- Custom aspect ratios.
-- Profile avatar and cover image presets.
-- News banner and thumbnail presets.
-- Image compression and resizing.
-- JPG, PNG and WebP support.
-- Multiple image selection.
-- Automatic image processing.
-- Maximum file-size validation.
-- Base64 and Data URI conversion.
-- Image preview widget.
-- Custom permission handling.
-- Error handling and temporary file cleanup.
-- Customizable UI and configurations.
-
-**Technologies:** Flutter, Dart, Image Picker, Image Cropper, Flutter Image Compress.
-
-**Package:** [https://pub.dev/packages/flutter_smart_image_picker](https://pub.dev/packages/flutter_smart_image_picker)
-
----
-
-### 3. Other Production Applications
-
-| Application                                                                                                    | Description                              | Key Implementations                             |
-| -------------------------------------------------------------------------------------------------------------- | ---------------------------------------- | ----------------------------------------------- |
-| [Pujari Ji](https://play.google.com/store/apps/details?id=com.app.pujari_ji)                                   | Spiritual services and booking platform  | Razorpay, Firebase, Booking Management          |
-| [As Pujari Ji](https://play.google.com/store/apps/details?id=com.app.aspujariji)                               | Service provider companion app           | Vendor Dashboard, Booking Management            |
-| [Day 2 Day Post](https://play.google.com/store/apps/details?id=com.app.day2daypost)                            | Poster and graphic designing application | 500+ Templates, CustomPainter                   |
-| [HRMS App](https://play.google.com/store/apps/details?id=com.payroll_project.rashmi_hrms)                      | Human Resource Management System         | Biometric Attendance, Payroll, JWT              |
-| [Housing Magic CP](https://play.google.com/store/apps/details?id=com.housingmagic.cp\&pcampaignid=web_share)   | Real estate application                  | Property Search, Google Maps                    |
-| [Global Job MG](https://play.google.com/store/apps/details?id=com.mgheewala_job_portal\&pcampaignid=web_share) | Job portal application                   | Resume Builder, Application Tracking            |
-| E-Shop                                                                                                         | E-commerce application                   | Cart, Wallet, Promo Codes, Multilingual Support |
-
-**Additional Projects:**
-
-- Real-time Live Chat using Firebase.
-- SQLite CRUD application.
-- 24×7 IT Support application.
+<p align="center">
+  <img src="https://img.shields.io/badge/Provider-State%20Management-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/GetX-State%20Management-purple?style=flat-square" />
+  <img src="https://img.shields.io/badge/Riverpod-State%20Management-00A67E?style=flat-square" />
+  <img src="https://img.shields.io/badge/REST%20API-Integration-green?style=flat-square" />
+  <img src="https://img.shields.io/badge/Razorpay-Payment-0C2451?style=flat-square" />
+  <img src="https://img.shields.io/badge/DigiLocker-Integration-1565C0?style=flat-square" />
+</p>
 
 ---
 
 ## 💼 Professional Experience
 
-### Flutter Developer — Weblord Infotech
+### 🏢 Weblord Infotech
+**Flutter Developer | January 2024 – Present**
 
-*January 2024 – Present*
+- Developing and maintaining production-ready Flutter applications.
+- Integrating REST APIs and third-party services.
+- Implementing Firebase services and push notifications.
+- Improving application performance and user experience.
+- Building reusable widgets and application features.
 
-- Developing cross-platform mobile applications using Flutter and Dart.
-- Implementing state management using Provider.
-- Integrating Firebase services and RESTful APIs.
-- Implementing Razorpay payment gateway.
-- Building reusable widgets and scalable application components.
-- Working on performance optimization and application stability.
-- Mentoring junior developers and following development best practices.
+### 🏢 Hindtech IT Solution
+**Flutter Developer | March 2023 – January 2024 | Lucknow**
 
-### Flutter Developer — Hindtech IT Solution
+- Developed cross-platform mobile applications using Flutter.
+- Integrated REST APIs and Firebase services.
+- Implemented state management and responsive UI.
+- Worked on application debugging and performance improvements.
 
-*March 2023 – January 2024 | Lucknow, India*
+### 🏢 Papaya Coders Pvt. Ltd.
+**Flutter Developer | January 2022 – March 2023 | Lucknow**
 
-- Developed 5+ production mobile applications using Flutter.
-- Implemented SQLite for local database management.
-- Improved application performance by approximately 30%.
-- Implemented offline functionality and data persistence.
-- Worked with REST APIs and third-party integrations.
-- Collaborated with teams in Agile development cycles.
+- Developed mobile application features using Flutter and Dart.
+- Integrated APIs, Firebase, and SQLite.
+- Implemented offline functionality and reusable UI components.
+- Collaborated with team members to deliver application features.
 
-### Junior Flutter Developer — Papaya Coders Pvt. Ltd.
+---
 
-*January 2022 – March 2023 | Lucknow, India*
+## 📱 Other Projects
 
-- Started professional mobile application development with Flutter.
-- Worked on UI development and reusable widgets.
-- Learned application architecture and API integration.
-- Participated in application development and debugging.
+| Project | Description | Store |
+|---|---|---|
+| 🛕 Pujari Ji | Religious Services Application | [View App](https://play.google.com/store/apps/details?id=com.app.pujari_ji) |
+| 🙏 As Pujari Ji | Religious Services Platform | [View App](https://play.google.com/store/apps/details?id=com.app.aspujariji) |
+| 📱 Day 2 Day Post | Social Posting Application | [View App](https://play.google.com/store/apps/details?id=com.app.day2daypost) |
+| 👨‍💼 HRMS App | Human Resource Management | [View App](https://play.google.com/store/apps/details?id=com.payroll_project.rashmi_hrms) |
+| 🏠 Housing Magic CP | Real Estate Application | [View App](https://play.google.com/store/apps/details?id=com.housingmagic.cp) |
+| 💼 Global Job MG | Job Portal Application | [View App](https://play.google.com/store/apps/details?id=com.mgheewala_job_portal) |
+
+**Other Development Projects:**
+- E-Shop Application
+- Firebase Live Chat
+- SQLite CRUD Module
+- 24×7 IT Support Tool
 
 ---
 
 ## 🎓 Education
 
-- **B.Tech** — Sagar Institute of Technology & Management (2021–2024)
-- **Diploma in Computer Science Engineering** — Government Polytechnic, Adampur, Gonda (2017–2020)
+🎓 **Bachelor of Technology (B.Tech)**  
+Sagar Institute of Technology & Management | 2021 – 2024
+
+🎓 **Diploma in Computer Science Engineering**  
+Government Polytechnic, Adampur, Gonda | 2017 – 2020
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=Ritesh22497&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Ritesh22497\&show_icons=true\&theme=tokyonight\&include_all_commits=true\&count_private=true)"/>   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ritesh22497&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Ritesh22497\&layout=compact\&theme=tokyonight)"/> \</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Ritesh22497&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritesh22497&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Ritesh22497&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=Ritesh22497\&theme=tokyonight)" alt="GitHub Streak"/> \</p>
-
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=Ritesh22497&theme=tokyonight&no-frame=true&row=1&column=7](https://github-profile-trophy.vercel.app/?username=Ritesh22497\&theme=tokyonight\&no-frame=true\&row=1\&column=7)" /> \</p>
+<p align="center">
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ritesh22497&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
-## 👀 Profile Visitors
+## 🐍 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Ritesh22497&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Ritesh22497\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ritesh22497/Ritesh22497/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in building innovative mobile applications, contributing to open-source projects and collaborating with developers.
+<p align="center">
+  <a href="https://github.com/Ritesh22497">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/ritesh-sharma-flutter">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:riteshthakur22497@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-\<p align="center">   \<b>📩 Open to Flutter Development Opportunities & Collaborations\</b>   \<br/>   \<a href="mailto\:riteshthakur22497\@gmail.com">riteshthakur22497\@gmail.com\</a> \</p>
+<p align="center">
+  📧 <b>riteshthakur22497@gmail.com</b>
+</p>
 
-\<p align="center">   \<i>"Building useful products, solving real-world problems, and sharing solutions with the developer community."\</i> \</p>
+---
+
+<h3 align="center">💙 Thanks for visiting my profile!</h3>
+
+<p align="center">
+  <i>Building apps, solving problems, and learning something new every day.</i>
+</p>
+
+<p align="center">
+  ⭐ <b>Let's build something amazing with Flutter!</b> ⭐
+</p>
